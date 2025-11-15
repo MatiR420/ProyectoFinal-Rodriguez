@@ -1,0 +1,182 @@
+[
+    {
+        "id": "abrigo-01",
+        "titulo": "Campera Azul Marino",
+        "imagen": "./img/abrigos/01.jpg",
+        "categoria": {
+            "nombre": "Abrigos",
+            "id": "abrigos"
+        },
+        "precio": 35000
+    },
+    {
+        "id": "abrigo-02",
+        "titulo": "Bomber Azul Oscuro",
+        "imagen": "./img/abrigos/02.jpg",
+        "categoria": {
+            "nombre": "Abrigos",
+            "id": "abrigos"
+        },
+        "precio": 37000
+    },
+    {
+        "id": "abrigo-03",
+        "titulo": "Campera Inflable Gris",
+        "imagen": "./img/abrigos/03.jpg",
+        "categoria": {
+            "nombre": "Abrigos",
+            "id": "abrigos"
+        },
+        "precio": 35000
+    },
+    {
+        "id": "abrigo-04",
+        "titulo": "Campera Inflable Bicolor",
+        "imagen": "./img/abrigos/04.jpg",
+        "categoria": {
+            "nombre": "Abrigos",
+            "id": "abrigos"
+        },
+        "precio": 35000
+    },
+    {
+        "id": "abrigo-05",
+        "titulo": "Campera Rompeviento Negra",
+        "imagen": "./img/abrigos/05.jpg",
+        "categoria": {
+            "nombre": "Abrigos",
+            "id": "abrigos"
+        },
+        "precio": 36000
+    },
+    {
+        "id": "remera-01",
+        "titulo": "Remera Azul",
+        "imagen": "./img/camisetas/01.jpg",
+        "categoria": {
+            "nombre": "Camisetas",
+            "id": "camisetas"
+        },
+        "precio": 5000
+    },
+    {
+        "id": "remera-02",
+        "titulo": "Remera Blanca Summer",
+        "imagen": "./img/camisetas/02.jpg",
+        "categoria": {
+            "nombre": "Camisetas",
+            "id": "camisetas"
+        },
+        "precio": 7000
+    },
+    {
+        "id": "remera-03",
+        "titulo": "Remera celeste summer",
+        "imagen": "./img/camisetas/03.jpg",
+        "categoria": {
+            "nombre": "Camisetas",
+            "id": "camisetas"
+        },
+        "precio": 7000
+    },
+    {
+        "id": "remera-04",
+        "titulo": "Remera Roja",
+        "imagen": "./img/camisetas/04.jpg",
+        "categoria": {
+            "nombre": "Camisetas",
+            "id": "camisetas"
+        },
+        "precio": 5000
+    },
+    {
+        "id": "remera-05",
+        "titulo": "Remera gris",
+        "imagen": "./img/camisetas/05.jpg",
+        "categoria": {
+            "nombre": "Camisetas",
+            "id": "camisetas"
+        },
+        "precio": 5000
+    },
+    {
+        "id": "remera-06",
+        "titulo": "Remera Bordo",
+        "imagen": "./img/camisetas/06.jpg",
+        "categoria": {
+            "nombre": "Camisetas",
+            "id": "camisetas"
+        },
+        "precio": 5000
+    },
+    {
+        "id": "camiseta-07",
+        "titulo": "Remera Verde Oliva",
+        "imagen": "./img/camisetas/07.jpg",
+        "categoria": {
+            "nombre": "Camisetas",
+            "id": "camisetas"
+        },
+        "precio": 5000
+    },
+    {
+        "id": "camiseta-08",
+        "titulo": "Remera Celeste",
+        "imagen": "./img/camisetas/08.jpg",
+        "categoria": {
+            "nombre": "Camisetas",
+            "id": "camisetas"
+        },
+        "precio": 5000
+    },
+    {
+        "id": "pantalon-01",
+        "titulo": "Pantalón Beige",
+        "imagen": "./img/pantalones/01.jpg",
+        "categoria": {
+            "nombre": "Pantalones",
+            "id": "pantalones"
+        },
+        "precio": 15000
+    },
+    {
+        "id": "pantalon-02",
+        "titulo": "Pantalón Blanco",
+        "imagen": "./img/pantalones/02.jpg",
+        "categoria": {
+            "nombre": "Pantalones",
+            "id": "pantalones"
+        },
+        "precio": 15000
+    },
+    {
+        "id": "pantalon-03",
+        "titulo": "Pantalón Negro Slim-Fit ",
+        "imagen": "./img/pantalones/03.jpg",
+        "categoria": {
+            "nombre": "Pantalones",
+            "id": "pantalones"
+        },
+        "precio": 15000
+    },
+    {
+        "id": "pantalon-04",
+        "titulo": "Pantalón Negro Regular",
+        "imagen": "./img/pantalones/04.jpg",
+        "categoria": {
+            "nombre": "Pantalones",
+            "id": "pantalones"
+        },
+        "precio": 15000
+    },
+    {
+        "id": "pantalon-05",
+        "titulo": "Pantalón Gris",
+        "imagen": "./img/pantalones/05.jpg",
+        "categoria": {
+            "nombre": "Pantalones",
+            "id": "pantalones"
+        },
+        "precio": 15000
+    }
+]
